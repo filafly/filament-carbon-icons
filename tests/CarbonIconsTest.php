@@ -18,8 +18,9 @@ use ReflectionClass;
 class CarbonIconsTest extends TestCase
 {
     /**
-     * Rich editor buttons Carbon has no icon for. Filament draws these with its own
-     * fi-o-* glyphs (not Heroicons), which stay distinct where one Carbon icon would not.
+     * Rich editor buttons Carbon has no distinct icon for (headings, and inserting a table
+     * or grid column/row before vs after). Filament draws these with its own fi-o-* glyphs
+     * (not Heroicons), which stay distinct where one Carbon icon would not.
      */
     private const UNMAPPED = [
         'forms:components.rich-editor.toolbar.h1',
@@ -28,6 +29,12 @@ class CarbonIconsTest extends TestCase
         'forms:components.rich-editor.toolbar.h4',
         'forms:components.rich-editor.toolbar.h5',
         'forms:components.rich-editor.toolbar.h6',
+        'forms:components.rich-editor.toolbar.grid_add_column_after',
+        'forms:components.rich-editor.toolbar.grid_add_column_before',
+        'forms:components.rich-editor.toolbar.table_add_column_after',
+        'forms:components.rich-editor.toolbar.table_add_column_before',
+        'forms:components.rich-editor.toolbar.table_add_row_after',
+        'forms:components.rich-editor.toolbar.table_add_row_before',
     ];
 
     /**

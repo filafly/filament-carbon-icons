@@ -172,7 +172,8 @@ class CarbonIcons extends IconSet
 
         // Aliases from later Filament 4.x and 5.x releases. Keys are alias strings, not *IconAlias
         // constants, because some constants only exist in later releases. Carbon has no heading
-        // (h1-h6) icons, so those keep Filament's own toolbar glyphs.
+        // (h1-h6) icons, and one icon each for inserting a column or row (not before/after),
+        // so those keep Filament's own toolbar glyphs.
         // Forms
         'forms::components.builder.actions.edit' => Carbon::Edit,
         'forms::components.modal-table-select.actions.select' => Carbon::Touch1,
@@ -195,8 +196,6 @@ class CarbonIcons extends IconSet
         'forms:components.rich-editor.toolbar.custom-blocks' => Carbon::Cube,
         'forms:components.rich-editor.toolbar.details' => Carbon::CollapseCategories,
         'forms:components.rich-editor.toolbar.grid' => Carbon::Grid,
-        'forms:components.rich-editor.toolbar.grid_add_column_after' => Carbon::ColumnInsert,
-        'forms:components.rich-editor.toolbar.grid_add_column_before' => Carbon::ColumnInsert,
         'forms:components.rich-editor.toolbar.grid_delete' => Carbon::TrashCan,
         'forms:components.rich-editor.toolbar.grid_delete_column' => Carbon::ColumnDelete,
         'forms:components.rich-editor.toolbar.highlight' => Carbon::TextHighlight,
@@ -213,10 +212,6 @@ class CarbonIcons extends IconSet
         'forms:components.rich-editor.toolbar.subscript' => Carbon::TextSubscript,
         'forms:components.rich-editor.toolbar.superscript' => Carbon::TextSuperscript,
         'forms:components.rich-editor.toolbar.table' => Carbon::Table,
-        'forms:components.rich-editor.toolbar.table_add_column_after' => Carbon::ColumnInsert,
-        'forms:components.rich-editor.toolbar.table_add_column_before' => Carbon::ColumnInsert,
-        'forms:components.rich-editor.toolbar.table_add_row_after' => Carbon::RowInsert,
-        'forms:components.rich-editor.toolbar.table_add_row_before' => Carbon::RowInsert,
         'forms:components.rich-editor.toolbar.table_delete' => Carbon::TrashCan,
         'forms:components.rich-editor.toolbar.table_delete_column' => Carbon::ColumnDelete,
         'forms:components.rich-editor.toolbar.table_delete_row' => Carbon::RowDelete,
